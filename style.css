@@ -242,6 +242,7 @@ html[data-theme="dark"] .theme-toggle .icon-moon {
 }
 
 .section-title + .press-group-label,
+.section-title + .press-grid,
 .section-title + .news-list,
 .section-title + .two-col-list,
 .section-title + .industry-body {
@@ -374,8 +375,8 @@ html[data-theme="dark"] .theme-toggle .icon-moon {
 
 .press-grid {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 0.35rem 1rem;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.35rem 1.25rem;
     margin: 0 -0.65rem;
 }
 
@@ -813,13 +814,18 @@ html[data-theme="dark"] .theme-toggle .icon-moon {
     .nav-wrap {
         width: 100%;
         justify-content: space-between;
+        gap: 0.5rem;
     }
 
     .site-nav {
-        gap: 0.95rem;
+        gap: 0.72rem;
         overflow-x: auto;
         -webkit-overflow-scrolling: touch;
         scrollbar-width: none;
+    }
+
+    .site-nav a {
+        font-size: 0.8rem;
     }
 
     .site-nav::-webkit-scrollbar {
